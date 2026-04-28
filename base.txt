@@ -1,0 +1,9 @@
+# profile-title: 🐝ItpagВПН(БС+ЧС+ГЛУШИЛКИ/
+# profile-update-interval: 1
+# Date/Time: 2026-04-28 /18:55 (Moscow)
+vless://0780f4f0-4a45-439a-a0de-797b34abbcd1@51.250.23.243:443?security=reality&encryption=none&pbk=XSyv5Fi_gW72GREh-PyGjfNfN4_Zyuuq6A-klKEU2Hc&headerType=none&fp=chrome&allowinsecure=0&type=tcp&flow=xtls-rprx-vision&sni=5post-gate.x5.ru#%F0%9F%87%B7%F0%9F%87%BA+%D0%91%D0%B5%D0%BB%D1%8B%D0%B9+%D1%81%D0%BF%D0%B8%D1%81%D0%BE%D0%BA
+
+vless://a03e82bb-67a2-45ee-855d-423e14a922f8@109.120.191.233:7443?security=reality&encryption=none&pbk=Z84J2IelR9ch3k8VtlVhhs5ycBUlXA7wHBWcBrjqnAw&headerType=none&fp=chrome&allowinsecure=0&type=tcp&sni=sso.passport.yandex.ru&sid=7dbf7d3233971d5c#%F0%9F%87%B9%F0%9F%87%B7+%F0%9F%93%B6LTE%7C%40xex_vpn+%235
+vless://6202b230-417c-4d8e-b624-0f71afa9c75d@185.148.104.253:8880?path=%2FFree-VPN-CF-Geo-Project%2FHK%3Fed%3D2560%26https%3A%2F%2Ft.me%2FWangCai2%F0%9F%87%A8%F0%9F%87%B3&security=none&encryption=none&host=joss.jak.biz.id&type=ws#%D0%9E%D0%B1%D1%85%D0%BE%D0%B4+%D0%B1%D0%BB%D0%BE%D0%BA%D0%B8%D1%80%D0%BE%D0%B2%D0%BE%D0%BA+%23023+%40FreeCFGHub
+vless://1cb91b20-49cc-59ff-8393-91808a4deede@v546965.hosted-by-vdsina.com:8443?security=reality&encryption=none&pbk=bVhVy1hZY_iw-sljlaeVbTBBa6SPvMm0Kg0tCC8CKHM&headerType=none&fp=chrome&allowinsecure=0&type=tcp&sni=www.ozon.ru&sid=ffffffffff#43.+%F0%9F%87%B3%F0%9F%87%B1+The+Netherlands
+vless://875c859a-4c7a-4647-bab9-2ffe55b05a46@217.16.21.98:41233?type=tcp&security=reality&pbk=rlRzhrkDp7lchCZiyIQSOgPZWa1f4pUEtKYGdECH_XQ&fp=chrome&sni=www.tesla.com&sid=6f&spx=%2F&flow=xtls-rprx-vision#🇫🇮CVEDC%20VPN%20%7C%7C%20LTE
